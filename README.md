@@ -268,7 +268,7 @@ finance-system/
 ## Transaction Management
 
 ![Transaction](public/screenshots/transactions1.png)
-![Transaction](public/screenshots/transactions2.png)
+![Transaction](public/screenshots/transaction2.png)
 
 ---
 
@@ -313,7 +313,7 @@ finance-system/
 
 **Muhammad Fiqih Irfiansyah**
 
-Backend Developer Enthusiast
+Junior Web Developer Enthusiast
 
 GitHub:  
 https://github.com/mfian16
